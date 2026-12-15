@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.34.0"
+  version: "0.35.0"
 
 package:
   name: redisvl
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/redisvl/redisvl-${{ version }}.tar.gz
-  sha256: b4d907ad97a50637aa1e141824db9d4264edcc9ab0b9212c3212f1330cb9739a
+  sha256: 170de1b8a7ae5a4adf7c025b14b42510178cb815223d4487e9c4519cfee79fc0
 
 build:
   number: 0
